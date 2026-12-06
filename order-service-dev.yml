@@ -2,3 +2,15 @@ demo:
   order-policy:
     message: Orders development policy v2
     max-quantity: 6
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5434/orders
+    username: orders_app
+    password: ${ORDERS_DB_PASSWORD}
+
+  flyway:
+    enabled: true
+
+  sql:
+    init:
+      mode: never

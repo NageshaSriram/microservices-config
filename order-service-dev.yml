@@ -2,6 +2,9 @@ demo:
   order-policy:
     message: Orders development policy v2
     max-quantity: 6
+  events:
+    routing-key: order.draft.created.v1
+
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5434/orders
@@ -14,3 +17,16 @@ spring:
   sql:
     init:
       mode: never
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: lab
+    password: "${RABBITMQ_PASSWORD}"
+    connection-timeout: 2s
+    publisher-confirm-type: correlated
+    publisher-returns: true
+    template:
+      mandatory: true
+      retry:
+        enabled: false

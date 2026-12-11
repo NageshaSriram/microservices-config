@@ -4,6 +4,8 @@ demo:
     max-quantity: 6
   events:
     routing-key: order.draft.created.v1
+  outbox:
+    pause-after-confirm-ms: 0
 
 spring:
   datasource:
@@ -30,3 +32,8 @@ spring:
       mandatory: true
       retry:
         enabled: false
+outbox:
+  relay:
+    enabled: true
+  poll-ms: 1000
+  lease-seconds: 30

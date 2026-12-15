@@ -47,3 +47,7 @@ outbox:
     enabled: true
   poll-ms: 1000
   lease-seconds: 30
+
+saga:
+  queue: orders.checkout.replies.v1
+  routing-key: orders.replies

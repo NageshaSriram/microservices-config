@@ -6,6 +6,8 @@ demo:
     routing-key: order.draft.created.v1
   outbox:
     pause-after-confirm-ms: 0
+  saga:
+    fail-void: false
 
 spring:
   datasource:

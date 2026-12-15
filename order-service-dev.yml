@@ -32,6 +32,16 @@ spring:
       mandatory: true
       retry:
         enabled: false
+    listener:
+      type: simple
+      simple:
+        acknowledge-mode: manual
+        prefetch: 1
+        concurrency: 1
+        max-concurrency: 1
+        retry:
+          enabled: false
+
 outbox:
   relay:
     enabled: true

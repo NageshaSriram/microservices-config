@@ -57,5 +57,4 @@ saga:
   reconcile-delay-seconds: 10
   watchdog:
     enabled: true
-  watchdog:
-  poll-ms: 1000
+    poll-ms: 1000

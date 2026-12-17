@@ -53,7 +53,7 @@ outbox:
 saga:
   queue: orders.checkout.replies.v1
   routing-key: orders.replies
-  forward-timeout-seconds: 30
+  forward-timeout-seconds: 120
   reconcile-delay-seconds: 10
   watchdog:
     enabled: true
